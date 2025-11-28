@@ -1,15 +1,19 @@
 import nextVitals from 'eslint-config-next/core-web-vitals';
 import nextTs from 'eslint-config-next/typescript';
 import eslintConfigPrettier from 'eslint-config-prettier/flat';
-import prettierRecommended from 'eslint-plugin-prettier/recommended';
+import prettier from 'eslint-plugin-prettier';
 import { defineConfig, globalIgnores } from 'eslint/config';
 
 const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
-  prettierRecommended,
+
   {
+    plugins: {
+      prettier,
+    },
     rules: {
+      'prettier/prettier': 'warn',
       'react/self-closing-comp': [
         'warn',
         {
@@ -24,7 +28,6 @@ const eslintConfig = defineConfig([
           varsIgnorePattern: '^_',
         },
       ],
-      'prettier/prettier': 'warn',
     },
   },
   eslintConfigPrettier,
