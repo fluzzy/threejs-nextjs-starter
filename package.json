@@ -1,7 +1,35 @@
 {
-  "name": "my-nextjs-app",
+  "name": "threejs-nextjs-starter",
   "version": "0.1.0",
   "private": true,
+  "description": "Three.js + React Three Fiber + Next.js starter kit with Tailwind CSS, shadcn/ui and Zustand.",
+  "keywords": [
+    "nextjs",
+    "next.js",
+    "react",
+    "reactjs",
+    "threejs",
+    "three.js",
+    "react-three-fiber",
+    "r3f",
+    "webgl",
+    "3d",
+    "3d-graphics",
+    "tailwindcss",
+    "tailwind-css",
+    "shadcn/ui",
+    "shadcn-ui",
+    "zustand",
+    "starter",
+    "boilerplate",
+    "template",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "fluzzy",
+    "email": "nick02190219@gmail.com"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

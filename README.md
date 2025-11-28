@@ -1,36 +1,71 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## threejs-nextjs-starter
 
-## Getting Started
+Three.js + React Three Fiber + Next.js starter kit.  
+Tailwind CSS, shadcn/ui, and Zustand are preconfigured so you can start building interactive 3D web experiences quickly.
 
-First, run the development server:
+---
+
+### Tech stack
+
+- **Framework**: Next.js (App Router)
+- **3D / Rendering**:
+  - three.js
+  - @react-three/fiber (React Three Fiber)
+  - @react-three/drei
+  - @react-three/rapier (physics)
+- **Styling / UI**:
+  - Tailwind CSS v4
+  - shadcn/ui (for headless UI components)
+  - tw-animate-css
+- **State management**: Zustand
+- **Others**:
+  - TypeScript
+  - ESLint + Prettier + import sorting
+
+---
+
+### Getting started
 
 ```bash
-npm run dev
-# or
+# Install dependencies
+yarn
+
+# Run dev server
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000` in your browser to see the default Three.js canvas scene.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Project structure (high level)
 
-## Learn More
+- `src/app/page.tsx`
+  - Main page. Dynamically imports and renders `CanvasViewer`.
+- `src/components/Canvas/CanvasViewer`
+  - Main viewer component that renders the 3D scene using Three.js / React Three Fiber.
+- `src/components/Canvas/Plane`
+  - Plane component used as the ground in the physics simulation.
+- `src/components/Canvas/Loader`
+  - Loader shown while 3D assets are being loaded.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Scripts
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+yarn dev       # start dev server
+yarn build     # build for production
+yarn start     # start production server
+yarn lint      # run ESLint
+yarn prettier  # format the codebase with Prettier
+```
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT License  
+Author: fluzzy (nick02190219@gmail.com)
+
+
