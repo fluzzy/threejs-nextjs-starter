@@ -24,6 +24,25 @@ Tailwind CSS, shadcn/ui, and Zustand are preconfigured so you can start building
 
 ---
 
+### Core versions
+
+- **Next.js**: v16
+- **React**: v19
+- **three.js**: v0.181
+- **@react-three/fiber**: v9
+- **@react-three/drei**: v10
+- **@react-three/rapier**: v2
+- **Tailwind CSS**: v4
+- **tw-animate-css**: v1.4
+- **Zustand**: v5
+- **TypeScript**: v5
+- **ESLint**: v9
+- **Prettier**: v3
+
+For the full list of dependencies and exact versions, see `package.json`.
+
+---
+
 ### Getting started
 
 ```bash
