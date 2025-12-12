@@ -86,5 +86,3 @@ yarn prettier  # format the codebase with Prettier
 
 MIT License  
 Author: fluzzy (nick02190219@gmail.com)
-
-

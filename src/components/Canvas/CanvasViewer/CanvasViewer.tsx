@@ -1,10 +1,10 @@
 'use client';
 
-import { Suspense } from 'react';
 import { OrbitControls, Preload } from '@react-three/drei';
 import { Canvas } from '@react-three/fiber';
 import { Physics, RigidBody } from '@react-three/rapier';
 import { useControls } from 'leva';
+import { Suspense } from 'react';
 import { Loader } from '../Loader';
 import { Plane } from '../Plane';
 
